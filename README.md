@@ -1,1 +1,1 @@
-# contact-tracing-project-oluwole-amos
+# Mini Project: Contact Tracing System 
